@@ -4,11 +4,17 @@ import { CreateProductoDto } from './dto/create-producto.dto';
 import { UpdateProductoDto } from './dto/update-producto.dto';
 import { ProductosService } from './productos.service';
 
+//Decoradores de Swagger empiezan por @Api son para documentacion de los endpoints.
 @ApiTags('productos')
 @Controller('productos')
 export class ProductosController {
   constructor(private readonly service: ProductosService) {}
 
+  //Vanila JS
+  //Contructor(service){
+  //this.service ServiceWorker
+  //}
+  
   @Post()
   @ApiOperation({ summary: 'Crear producto' })
   create(@Body() dto: CreateProductoDto) {

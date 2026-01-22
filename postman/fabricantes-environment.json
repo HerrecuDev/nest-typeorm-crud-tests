@@ -1,0 +1,22 @@
+{
+  "id": "nest-typeorm-fabricantes-env",
+  "name": "NestJS TypeORM Fabricantes Environment",
+  "values": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000",
+      "type": "text",
+      "enabled": true
+    },
+    {
+      "key": "fabricanteId",
+      "value": "",
+      "type": "text",
+      "enabled": true,
+      "description": "ID del fabricante creado (se actualiza automáticamente)"
+    }
+  ],
+  "_postman_variable_scope": "environment",
+  "_postman_exported_at": "2026-01-22T00:00:00.000Z",
+  "_postman_exported_using": "Postman"
+}

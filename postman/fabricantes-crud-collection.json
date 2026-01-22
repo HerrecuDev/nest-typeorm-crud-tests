@@ -1,0 +1,179 @@
+{
+  "info": {
+    "_postman_id": "fabricantes-crud-collection",
+    "name": "Fabricantes CRUD",
+    "description": "Colección para probar el CRUD de fabricantes del proyecto NestJS + TypeORM",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Crear Fabricante",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"nombre\": \"TechCorp Industries\",\n    \"pais\": \"España\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/fabricantes",
+          "host": ["{{baseUrl}}"],
+          "path": ["fabricantes"]
+        },
+        "description": "Crear un nuevo fabricante. El nombre debe ser único."
+      },
+      "response": []
+    },
+    {
+      "name": "Listar Fabricantes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/fabricantes",
+          "host": ["{{baseUrl}}"],
+          "path": ["fabricantes"]
+        },
+        "description": "Obtener lista de todos los fabricantes."
+      },
+      "response": []
+    },
+    {
+      "name": "Obtener Fabricante por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/fabricantes/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["fabricantes", "1"]
+        },
+        "description": "Obtener un fabricante específico por su ID."
+      },
+      "response": []
+    },
+    {
+      "name": "Obtener Fabricante con Productos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/fabricantes/1?includeProductos=true",
+          "host": ["{{baseUrl}}"],
+          "path": ["fabricantes", "1"],
+          "query": [
+            {
+              "key": "includeProductos",
+              "value": "true"
+            }
+          ]
+        },
+        "description": "Obtener un fabricante específico con su lista de productos relacionados."
+      },
+      "response": []
+    },
+    {
+      "name": "Actualizar Fabricante",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"pais\": \"Estados Unidos\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/fabricantes/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["fabricantes", "1"]
+        },
+        "description": "Actualizar campos específicos de un fabricante (nombre o pais)."
+      },
+      "response": []
+    },
+    {
+      "name": "Eliminar Fabricante",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/fabricantes/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["fabricantes", "1"]
+        },
+        "description": "Eliminar un fabricante por su ID. Solo funciona si no tiene productos asociados."
+      },
+      "response": []
+    },
+    {
+      "name": "Crear Fabricante Sin País",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"nombre\": \"Global Electronics\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/fabricantes",
+          "host": ["{{baseUrl}}"],
+          "path": ["fabricantes"]
+        },
+        "description": "Crear fabricante sin especificar país (campo opcional)."
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [""]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [""]
+      }
+    }
+  ]
+}

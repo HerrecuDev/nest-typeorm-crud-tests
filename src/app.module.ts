@@ -5,6 +5,8 @@ import { FabricantesModule } from './fabricantes/fabricantes.module';
 import { ProductosModule } from './productos/productos.module';
 import {Empleado} from "./empleados/empleado.entity";
 import {EmpleadosModule} from "./empleados/empleados.module";
+import { ComercialesModule } from './comerciales/comerciales.module';
+import { ComercialesModule } from './comerciales/comerciales.module';
 
 @Module({
   imports: [
@@ -30,6 +32,7 @@ import {EmpleadosModule} from "./empleados/empleados.module";
     FabricantesModule,
     ProductosModule,
     EmpleadosModule,
+    ComercialesModule,
 
   ]
 })

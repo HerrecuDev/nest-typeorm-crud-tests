@@ -5,6 +5,8 @@ import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 import { AppModule } from './app.module';
 
 async function bootstrap() {
+
+  //Extractor de promesas.
   const app = await NestFactory.create(AppModule);
 
   app.useGlobalPipes(
